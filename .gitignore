@@ -1,0 +1,41 @@
+# --- Secrets: never commit (ANTHROPIC_API_KEY lives in .env) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+data/.jwt_secret
+data/.canary
+.claude/settings.local.json
+
+# --- Runtime data (may hold uploaded reviews, embeddings, audit events) ---
+logs/
+*.log
+data/returniq.db*
+data/chroma/
+data/uploads/
+
+# --- Python ---
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Frontend (also covered by ui/.gitignore) ---
+ui/node_modules/
+ui/.next/
+ui/out/
+ui/*.tsbuildinfo
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

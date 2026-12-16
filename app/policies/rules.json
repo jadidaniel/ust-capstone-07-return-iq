@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "automatic": ["view_dashboard", "generate_report", "flag_sku_high_risk", "export_pdf", "export_csv", "read", "report", "export", "flag"],
+  "always_approval": {
+    "recommend_pause_listing": "Always high impact: pausing a listing changes revenue",
+    "draft_supplier_contact": "Always high impact: external communication",
+    "suggest_refund_policy_change": "Always high impact: changes customer-facing policy"
+  },
+  "approval_threshold_usd": 5000,
+  "manager_only": ["delete_merchant_data"],
+  "roles": ["analyst", "manager"]
+}
