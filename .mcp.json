@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "returniq-readonly": { "command": "python", "args": ["scripts/mcp_returniq_readonly.py"] }
+  }
+}

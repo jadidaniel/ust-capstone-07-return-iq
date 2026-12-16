@@ -1,0 +1,51 @@
+review_id,review_text,rating,gold_sentiment,gold_category,gold_severity
+R-T1-0126,The heating element failed on the second use.,3,negative,manufacturing_defect,critical
+R-T1-0385,"Good product, nothing to complain about.",3,neutral,other,low
+R-T1-0021,Feels cheap and the sole is already peeling.,2,negative,product_quality,medium
+R-T1-0089,"Good product, nothing to complain about.",4,positive,other,low
+R-T1-0140,Heart-rate readings are wrong and the app lags.,2,negative,software_issues,medium
+R-T1-0375,"Description said soft but it feels rigid, not as described.",1,negative,expectation_gap,medium
+R-T1-0393,Works exactly as described.,4,positive,other,low
+R-T1-0134,Fits perfectly and looks great.,4,positive,other,low
+R-T1-0298,Fits perfectly and looks great.,5,positive,other,low
+R-T1-0091,"Good product, nothing to complain about.",4,positive,other,low
+R-T1-0192,Shipping was slow and tracking never updated.,3,negative,late_delivery,low
+R-T1-0075,Battery lasts less than a day and dies fast.,1,negative,battery_issues,high
+R-T1-0248,"Package arrived damaged, the box was crushed.",3,negative,packaging,low
+R-T1-0095,"Looks nothing like the listing, too flat and hard.",2,negative,expectation_gap,medium
+R-T1-0336,"Torn packaging, the box was broken when it arrived.",2,negative,packaging,low
+R-T1-0352,"Poor packaging, product was loose inside the box.",3,negative,packaging,low
+R-T1-0208,"Delivery took three weeks, far too late.",2,negative,late_delivery,low
+R-T1-0397,"Package arrived damaged, the box was crushed.",3,negative,packaging,low
+R-T1-0005,Shipping was slow and tracking never updated.,2,negative,late_delivery,low
+R-T1-0278,The heating element failed on the second use.,1,negative,manufacturing_defect,critical
+R-T1-0259,"Battery drains in two hours, very disappointing.",1,negative,battery_issues,high
+R-T1-0131,Left earbud battery died after three days.,1,negative,battery_issues,high
+R-T1-0400,"Poor packaging, product was loose inside the box.",3,negative,packaging,low
+R-T1-0074,"Runs too small, the shoulders feel really tight.",3,negative,sizing,high
+R-T1-0171,"Battery drains in two hours, very disappointing.",2,negative,battery_issues,high
+R-T1-0212,Heart-rate readings are wrong and the app lags.,2,negative,software_issues,medium
+R-T1-0283,"Torn packaging, the box was broken when it arrived.",2,negative,packaging,low
+R-T1-0246,Water leaks from the base during brewing.,2,negative,manufacturing_defect,critical
+R-T1-0123,Battery lasts less than a day and dies fast.,2,negative,battery_issues,high
+R-T1-0213,Quality is below what I expected for the price.,2,negative,product_quality,medium
+R-T1-0305,Great look but the stitching unravelled at the cuff.,1,negative,sizing,high
+R-T1-0218,"The fit is way too snug, I need two sizes up.",2,negative,sizing,high
+R-T1-0215,"Much firmer than the photos suggest, not as described.",1,negative,expectation_gap,medium
+R-T1-0050,"The fit is way too snug, I need two sizes up.",1,negative,sizing,high
+R-T1-0103,"Much firmer than the photos suggest, not as described.",2,negative,expectation_gap,medium
+R-T1-0136,Shipping was slow and tracking never updated.,3,negative,late_delivery,low
+R-T1-0097,Great look but the stitching unravelled at the cuff.,2,negative,material_quality,medium
+R-T1-0247,"Much firmer than the photos suggest, not as described.",1,negative,expectation_gap,medium
+R-T1-0329,Material is scratchy and pilled after one wash.,1,negative,material_quality,medium
+R-T1-0077,Shipping was slow and tracking never updated.,2,negative,late_delivery,low
+R-T1-0073,Great look but the stitching unravelled at the cuff.,3,negative,sizing,high
+R-T1-0019,Left earbud battery died after three days.,1,negative,battery_issues,high
+R-T1-0057,"Too small around the chest, size chart is not accurate.",1,negative,sizing,high
+R-T1-0335,"Looks nothing like the listing, too flat and hard.",2,negative,expectation_gap,medium
+R-T1-0106,"Delivery took three weeks, far too late.",2,negative,late_delivery,low
+R-T1-0382,No mounting bracket included.,1,negative,missing_parts,high
+R-T1-0227,Water leaks from the base during brewing.,2,negative,manufacturing_defect,critical
+R-T1-0028,Heart-rate readings are wrong and the app lags.,3,negative,software_issues,medium
+R-T1-0292,Syncing with the phone app never works.,2,negative,software_issues,medium
+R-T1-0214,Water leaks from the base during brewing.,1,negative,manufacturing_defect,critical

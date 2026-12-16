@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+python-dotenv
+httpx
+anthropic
+pandas
+numpy
+openpyxl
+pyyaml
+sqlalchemy
+chromadb
+pyjwt
+reportlab
+pytest
+pytest-asyncio

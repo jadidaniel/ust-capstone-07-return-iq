@@ -1,0 +1,22 @@
+# Business-domain rule pack (control 8). Loaded by app/config.py
+limits:
+  max_file_mb: 10            # gateway rejects bigger uploads
+  max_rows: 5000             # rule pack row limit
+  sandbox_hard_rows: 20000   # parser process hard ceiling
+  sandbox_timeout_s: 30
+allowed_extensions: [".csv", ".xlsx"]
+required_columns: [review_text, rating, product_or_sku]
+rate_limits:
+  uploads_per_hour: 10
+  chat_per_minute: 60
+budget:
+  daily_tokens_per_tenant: 2000000
+financial:
+  default_aov: 50
+  approval_threshold_usd: 5000
+risk:
+  weights: {complaint_frequency: 0.35, average_severity: 0.25, refund_impact_share: 0.25, negative_share: 0.15}
+  high_risk_at: 70
+  severity_scale: {low: 0.25, medium: 0.5, high: 0.75, critical: 1.0}
+min_confidence: 0.5
+no_customer_profiling: true
